@@ -1,12 +1,29 @@
-# CS4246 Setup Guide
-## Docker
+# Docker
+
+## Installation
+
+Since we will use Docker for our setup, you will need to install it first. Please follow the installation procedure based on your operating system given below.
+
+### Linux (Ubuntu)
+
+https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
+
+### Mac
+
+https://docs.docker.com/docker-for-mac/install/
+
+### Windows
+
+https://docs.docker.com/docker-for-windows/install/
+
+## Base Image
 
 Please follow the Docker usage guide: https://github.com/cs4246/docker-base. This is the preferred way to do things as to minimize the issues regarding compatibilities and complexities that might arise due to different hardware and operating system. 
 
 However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
 
-## Manual Setup
-### Virtual Environment
+# Manual Setup
+## Virtual Environment
 Install the ``pyenv``, Python version management tools by executing
 ```
 curl https://pyenv.run | bash
@@ -29,7 +46,7 @@ pyenv activate cs4246
 ```
 Now you are ready to use the virtual environment. Remember, whenever you want to work with your virtual environment, re-execute the above command.
 
-### Gym Grid Driving
+## Gym Grid Driving
 
 Grid Driving environment, an OpenAI gym environment, will be used throughout the course. Please visit the simulator page to familiarize yourself: https://github.com/cs4246/gym-grid-driving.  
 
