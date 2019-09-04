@@ -15,7 +15,7 @@ pip install /path/to/your/agent.zip
 
 Make sure that you uploaded the correct zipped agent file with the [appropriate formatting](https://github.com/cs4246/meta/wiki/Web-Submission#submission) (appropriate modification of template). This error indicates that the runner can't find the agent in the Python virtual environment.
 
-To check whether your agent can be found, follow the [install instruction](https://github.com/cs4246/meta/wiki/_new#agentinstallexception), then open ``python`` terminal and type:
+To check whether your agent can be found, follow the [install instruction](https://github.com/cs4246/meta/wiki/Frequently-Asked-Questions#agentinstallexception), then open ``python`` terminal and type:
 ```
 import agent
 ```
