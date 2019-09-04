@@ -1,0 +1,31 @@
+# Web Submission
+
+## How do I fix certain error on submission?
+
+### AgentInstallException
+
+Check the error that is given and fix accordingly. It is important to note that **internet connection is disabled** during agent installation. Any attempt to access the outer world (internet) will result in an error.
+
+You can check whether your agent is installable by running:
+```
+pip install /path/to/your/agent.zip
+```
+
+### AgentNotFound
+
+Make sure that you uploaded the correct zipped agent file with the [appropriate formatting](https://github.com/cs4246/meta/wiki/Web-Submission#submission) (appropriate modification of template). This error indicates that the runner can't find the agent in the Python virtual environment.
+
+To check whether your agent can be found, follow the [install instruction](https://github.com/cs4246/meta/wiki/_new#agentinstallexception), then open ``python`` terminal and type:
+```
+import agent
+```
+
+If it didn't crash, it means that you are good to go.
+
+### TimeoutException
+
+This means that your agent is not fast enough. You have to make your agent runs faster.
+
+### MalformedOutputError
+
+This error usually indicates that there is some issue with the output of the program (agent), or somehow it fails to run.
