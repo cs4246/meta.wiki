@@ -13,12 +13,25 @@ pip install /path/to/your/agent.zip
 
 **IMPORTANT:** Make sure that you uploaded the correct zipped agent file with the [appropriate formatting](https://github.com/cs4246/meta/wiki/Web-Submission#submission) (appropriate modification of template). Most of the time the error arises because of the introduction of additional folder. For example:
 ```
-agent.zip
-    agent
+// Incorrect folder structure
+
+<something>.zip
+    agent/
         setup.py
+        agent/
+            __init__.py
+            ...
+```
+The above folder structure is **incorrect**. To make sure that you zip correctly, please enter the folder in which the ``setup.py`` resides, then select all files (``setup.py`` and ``agent/`` folder), then compress it. That should give you:
+```
+// Correct folder structure
+
+<something>.zip
+    setup.py
+    agent/
+        __init__.py
         ...
 ```
-The above folder structure is **incorrect**.
 
 
 ### AgentNotFound
