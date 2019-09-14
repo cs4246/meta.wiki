@@ -2,7 +2,7 @@
 
 ## How do I fix certain error on submission?
 
-### AgentInstallException
+### AgentInstallError
 
 Check the error that is given and fix accordingly. It is important to note that **internet connection is disabled** during agent installation. Any attempt to access the outer world (internet) will result in an error.
 
