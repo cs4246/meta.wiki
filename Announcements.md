@@ -1,2 +1,2 @@
-* Test announcement 1
-* The weather is nice today!
+* Test announcement 1 <!-- danger -->
+* The weather is nice today! <!-- success -->
