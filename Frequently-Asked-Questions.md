@@ -52,3 +52,7 @@ This means that your agent is not fast enough. You have to make your agent runs 
 ### MalformedOutputError
 
 This error usually indicates that there is some issue with the output of the program (agent), or somehow it fails to run.
+
+### RunnerError
+
+This usually caused by the agent exiting with a non-zero exit code. Please read the error message to figure out what's wrong. If the returned error message is empty, it's most likely being caused by a bad system call (see [known issues](https://github.com/cs4246/meta/wiki/Known-Issues)).
