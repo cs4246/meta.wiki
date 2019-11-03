@@ -22,6 +22,7 @@ setup.py
 agent/
     __init__.py
     ...
+...
 ```
 
 And your ``__init__.py`` will have to at least contain function ``create_agent(test_case_id)`` which will return the agent with the specified ``test_case_id``.
