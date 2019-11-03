@@ -21,8 +21,9 @@ pip install /path/to/your/agent.zip
         agent/
             __init__.py
             ...
+        ...
 ```
-The above folder structure is **incorrect**. To make sure that you zip correctly, please enter the folder in which the ``setup.py`` resides, then select all files (``setup.py`` and ``agent/`` folder), then compress it. That should give you:
+The above folder structure is **incorrect**. To make sure that you zip correctly, please enter the folder in which the ``setup.py`` resides, then select all files (``setup.py``, ``agent/`` folder, ``MANIFEST.in``, etc), then compress it. That should give you:
 ```
 // Correct folder structure
 
@@ -31,6 +32,7 @@ The above folder structure is **incorrect**. To make sure that you zip correctly
     agent/
         __init__.py
         ...
+    ...
 ```
 
 
