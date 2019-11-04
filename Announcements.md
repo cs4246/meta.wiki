@@ -1,1 +1,1 @@
-* Please refrain from using <i>np.matmul</i> and <i>np.dot</i> as they are <a href="https://github.com/cs4246/meta/wiki/Known-Issues"><b>unsupported</b></a>. <!-- alert-info -->
+ 
