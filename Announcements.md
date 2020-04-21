@@ -1,1 +1,1 @@
- * We are experincing **network disruptions**. Please refrain from making any submission. <!-- alert-info -->
+ * We are experiencing **network disruptions**. Please refrain from making any submission. <!-- alert-info -->
