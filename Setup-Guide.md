@@ -54,9 +54,9 @@ To install it in our virtual environment, first, you need to clone it into your 
 ```
 git clone https://github.com/cs4246/gym-grid-driving.git
 ```
-Then move to the cloned directory, which by default would be ``simulator-4246``. If you are in Linux or Mac, then you can move directory by invoking 
+Then move to the cloned directory, which by default would be ``gym-grid-driving``. If you are in Linux or Mac, then you can move directory by invoking 
 ```
-cd simulator-4246
+cd gym-grid-driving
 ```
 Then you can install the simulator
 ```
