@@ -53,7 +53,7 @@ This means that your agent is not fast enough. You have to make your agent runs 
 
 ### MalformedOutputError
 
-This error usually indicates that there is some issue with the output of the program (agent), or somehow it fails to run.
+This error usually indicates that there is some issue with the output of the program (agent), or somehow it fails to run. In most cases, this error is triggered by some print function somewhere in **your code** (not in our code).
 
 ### RunnerError
 
