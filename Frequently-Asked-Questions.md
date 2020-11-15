@@ -38,6 +38,8 @@ The above folder structure is **incorrect**. To make sure that you zip correctly
 
 ### AgentNotFound
 
+Note: this guide also applies to other import related errors.
+
 This error indicates that the runner can't find the agent in the Python virtual environment.
 
 To check whether your agent can be found, follow the [install instruction](https://github.com/cs4246/meta/wiki/Frequently-Asked-Questions#agentinstallerror), then open ``python`` terminal and type:
