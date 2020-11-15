@@ -42,7 +42,9 @@ This error indicates that the runner can't find the agent in the Python virtual 
 
 To check whether your agent can be found, follow the [install instruction](https://github.com/cs4246/meta/wiki/Frequently-Asked-Questions#agentinstallerror), then open ``python`` terminal and type:
 ```
-import agent
+test_case_id = None # change with the appropriate test case ID if your agent depends on one
+from agent import create_agent
+create_agent(test_case_id)
 ```
 
 If it didn't crash, it means that you are good to go.
