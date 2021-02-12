@@ -31,6 +31,12 @@ It might be useful for you to read our FAQ before proceeding with your submissio
 [Frequently Asked Questions](https://github.com/cs4246/meta/wiki/Frequently-Asked-Questions). You might also benefit from reading our system's 
 [known issues](https://github.com/cs4246/meta/wiki/Known-Issues).
 
+# Interpreting Result
+
+The evaluation result indicates the reward received by the agent for each step and the cumulative reward. To pass the test case, you need to get reward 10 for each test case, which is received upon reaching the goal state. 
+The Verdict shows the number of test cases passed which is equal to marks gained for the homework. 
+
+
 **Important:** 
 
 1. There will be some delay before your submission will get processed depending on the number of queues. Hence, make sure that your submission runs locally before submitting.
