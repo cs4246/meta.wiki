@@ -36,8 +36,7 @@ Note the following points regarding interpreting the evaluation in aiVLE.
 
 1. The evaluation result indicates the reward received by the agent for each step and the cumulative reward. 
 2. To pass the test case, just green tick is not enough. You need to get the reward of 10 for each test case, which is received upon reaching the goal state. 
-3. The Verdict shows the number of test cases passed. For Homework 1, the verdict is also the points gained i.e. 4 each for task A and B.
-
+3. The Verdict shows the number of test cases passed. For Homework 1, the verdict is also the points gained. Both part (a) and (b) have 4 test cases for 4 points each.
 
 **Important:** 
 
