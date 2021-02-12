@@ -33,8 +33,9 @@ It might be useful for you to read our FAQ before proceeding with your submissio
 
 # Interpreting Result
 
-The evaluation result indicates the reward received by the agent for each step and the cumulative reward. To pass the test case, you need to get reward 10 for each test case, which is received upon reaching the goal state. 
-The Verdict shows the number of test cases passed which is equal to marks gained for the homework. 
+The evaluation result indicates the reward received by the agent for each step and the cumulative reward. 
+To pass the test case, you need to get the reward of 10 for each test case, which is received upon reaching the goal state. 
+The Verdict shows the number of test cases passed. For Homework 1, the verdict is also the points gained i.e. 4 each for task A and B.
 
 
 **Important:** 
