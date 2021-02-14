@@ -3,7 +3,7 @@
 Before you can use the web submission, you have to register to the website: 
 
 1. Visit: https://cs4246.comp.nus.edu.sg/signup/
-2. Fill up the details accordingly, with Student ID being AXXXXXXXX and associated xxx@u.nus.edu email id.
+2. Fill up the details accordingly, with Student ID being AXXXXXXXX and associated exxxxxxx@u.nus.edu email id.
 3. Follow the requirement for the password, and press submit to register
 
 **Important:** we will manually accept registration, please register early and avoid registering just before the deadline since it might not be processed in time.
