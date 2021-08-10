@@ -1,4 +1,4 @@
-# Web Submission
+# Assignment Submission Guide
 
 ## How do I fix certain error on submission?
 
@@ -61,4 +61,12 @@ This error usually indicates that there is some issue with the output of the pro
 
 ### RunnerError
 
-This usually caused by the agent exiting with a non-zero exit code. Please read the error message to figure out what's wrong. If the returned error message is empty, it's most likely being caused by a bad system call (see [known issues](https://github.com/cs4246/meta/wiki/Known-Issues)).
+This usually caused by the agent exiting with a non-zero exit code. Please read the error message to figure out what's wrong. If the returned error message is empty, it's most likely being caused by a bad system call (see known issues).
+
+# Known issues
+
+### Numpy
+
+* ``numpy.matmul``, ``numpy.dot``, and ``numpy.inner`` is **not supported** due to its nature of invoking bad _system call_ which is blocked by [_seccomp_](https://en.wikipedia.org/wiki/Seccomp).
+  * ``@`` operator, which is a [shorthand for ``numpy.dot``](https://numpy.org/devdocs/user/numpy-for-matlab-users.html#long-answer), is also not supported.
+  * ``*`` operator between [``matrix``](https://docs.scipy.org/doc/numpy/reference/generated/numpy.matrix.html) [will call ``numpy.dot``](https://github.com/numpy/numpy/blob/143d7135c593d5fe0b769210084b68fcf48da212/numpy/matrixlib/defmatrix.py#L217), hence is also not supported.
