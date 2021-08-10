@@ -1,6 +1,6 @@
 There are two ways you can set up the programming environment:
 
-- Use a Docker image that we have set up for you, which is strongly recommended.
+- Use a Docker image that we have set up for you, which is **highly recommended**.
 - Manually set it up by your self.
 
 # Docker
@@ -27,7 +27,7 @@ Please follow the Docker usage guide: <https://github.com/cs4246/docker-base>. T
 
 ## Get Familer with Grid Driving Environment
 
-Now you should have set up your docker and can run your codes in it, then please jump to the last section [Gym Grid Driving](#gym-grid-driving), note that you **don't** have to install the Grid Driving environment anymore, as it has been included in the docker, but you may want to familiarize it, since all the programming homeworks will be carried out on it.
+Now you should have set up your docker and could run your codes in it, then please jump to the last section [Gym Grid Driving](#gym-grid-driving). Note that you **don't** have to install the Grid Driving environment anymore, as it has been included in the docker, but you may want to get familer with it, because we will carry out all the programming homeworks on it.
 
 However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
 
