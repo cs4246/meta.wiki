@@ -28,8 +28,8 @@ agent/
 <!-- And your ``__init__.py`` will have to at least contain function ``create_agent(test_case_id)`` which will return the agent with the specified ``test_case_id``. -->
 
 It might be useful for you to read our FAQ before proceeding with your submission:
-[Frequently Asked Questions](https://github.com/cs4246/meta/wiki/Frequently-Asked-Questions). You might also benefit from reading our system's 
-[known issues](https://github.com/cs4246/meta/wiki/Known-Issues).
+[Frequently Asked Questions](https://github.com/cs4246/meta/wiki/04-FAQ). You might also benefit from reading our system's 
+[known issues](https://github.com/cs4246/meta/wiki/04-FAQ#known-issues).
 
 # Interpreting Result
 Note the following points regarding interpreting the evaluation in aiVLE.
