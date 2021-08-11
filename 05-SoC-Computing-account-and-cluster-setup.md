@@ -19,6 +19,12 @@ Three steps to get access to SoC Compute Cluster:
 
 ![](https://imgur.com/gUanTzP.png)
 
-* Setup SoC VPN (if you are outside SoC network) <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>
+* Setup SoC VPN (if you are outside SoC network) <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>. Feel free to use the clients mentioned in the guide. The VPN configuration details are as follows:
+   * Connection Name: SoC VPN
+   * Remote Gateway: webvpn.comp.nus.edu.sg (or staffvpn.comp.nus.edu.sg for staff users)
+   * Port: 443
+   * Username: NUSNET id (without domain)
+   * Password: NUSNET password
+   * Client Certificate: No
 
 To use it, <https://dochub.comp.nus.edu.sg/cf/guides/compute-cluster/start>
