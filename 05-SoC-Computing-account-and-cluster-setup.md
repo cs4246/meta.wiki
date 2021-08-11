@@ -1,0 +1,22 @@
+## SoC Compute Cluster
+
+SoC Compute Cluster is a high-performance Linux server farm designed to support high-performance and/or distributed computing applications. We would be using the compute cluster for our assignments and evaluations. You can also use the cluster computational resources for your project.
+
+SoC Compute Cluster is a high-performance server farm to support high-performance and/or distributed computing applications. The cluster can be used for:
+
+* MPI programs
+* C, C++, Java programs
+* Engineering programs which incorporate algorithms of a parallel nature
+* Long-running experiments
+* Large computations which require more CPUs than your PC
+* A compute cluster can provide greater computational power than a single computer can provide. Only programs that cannot reasonably be handled using a PC or single server-based solution and can be adapted to a parallel and distributed environment are suitable. If your program can be solved on a faster standalone PC or server, it is the recommended solution.
+
+**It is mandatory for the students to create an SoC account and setup their access to the SoC compute cluster **
+
+Three steps to get access to SoC Compute Cluster:
+* Create SoC account <https://mysoc.nus.edu.sg/~newacct>
+* Activate SoC Compute Cluster <https://mysoc.nus.edu.sg/~myacct/services.cgi>
+
+* Setup SoC VPN (if you are outside SoC network) <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>
+
+To use it, <https://dochub.comp.nus.edu.sg/cf/guides/compute-cluster/start>
