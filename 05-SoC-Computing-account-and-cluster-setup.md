@@ -11,7 +11,7 @@ SoC Compute Cluster is a high-performance server farm to support high-performanc
 * Large computations which require more CPUs than your PC
 * A compute cluster can provide greater computational power than a single computer can provide. Only programs that cannot reasonably be handled using a PC or single server-based solution and can be adapted to a parallel and distributed environment are suitable. If your program can be solved on a faster standalone PC or server, it is the recommended solution.
 
-<span style="color:red">__It is mandatory for the students to create an SoC account and setup their access to the SoC compute cluster__</span>
+### It is mandatory for the students to create an SoC account and setup their access to the SoC compute cluster
 
 Three steps to get access to SoC Compute Cluster:
 * __Signup for an SoC account:__ <https://mysoc.nus.edu.sg/~newacct>
