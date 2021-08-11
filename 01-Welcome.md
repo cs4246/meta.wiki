@@ -12,5 +12,5 @@
   * How to setup the programming environment on your own desktop: <https://github.com/cs4246/meta/wiki/02-Setup-Guide>
   * How to pull and use the Docker image: <https://github.com/cs4246/docker-base>
   * How to use the Grid Driving environment: <https://github.com/cs4246/gym-grid-driving>
-  * A walk-through of the Grid Driving environment on Google Colab: <>
+  * A walk-through of the Grid Driving environment on Google Colab: <https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd>
   * How to register and submit programming homeworks on aiVLE: <https://github.com/cs4246/meta/wiki/03-Assignment-Submission-Guide>
