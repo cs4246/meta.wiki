@@ -16,7 +16,9 @@ SoC Compute Cluster is a high-performance server farm to support high-performanc
 Three steps to get access to SoC Compute Cluster:
 * Create SoC account <https://mysoc.nus.edu.sg/~newacct>
 * Activate SoC Compute Cluster <https://mysoc.nus.edu.sg/~myacct/services.cgi>
-![](https://i.ibb.co/zxhZXtV/Screen-Shot-2021-08-11-at-12-45-34-PM.png)
+
+![](https://imgur.com/gUanTzP.png)
+
 * Setup SoC VPN (if you are outside SoC network) <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>
 
 To use it, <https://dochub.comp.nus.edu.sg/cf/guides/compute-cluster/start>
