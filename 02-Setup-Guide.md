@@ -21,6 +21,8 @@ Since we will use Docker for our setup, you will need to install it first. Pleas
 
 <https://docs.docker.com/docker-for-windows/install/>
 
+**For Win10 home user**: if you meet some problems that showing you cannot install docker on win10 home, please try to update your os to latest version!
+
 ## Base Image
 
 Please follow the Docker usage guide: <https://github.com/cs4246/docker-base>. This is the preferred way to do things as to minimize the issues regarding compatibilities and complexities that might arise due to different hardware and operating system. 
