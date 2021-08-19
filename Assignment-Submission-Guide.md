@@ -1,7 +1,3 @@
-:lock:	Locked, coming soon.
-
-<!--- # Registration
-
 Before you can use the web submission, you have to register to the website: 
 
 1. Visit: https://cs4246.comp.nus.edu.sg/signup/
@@ -30,8 +26,7 @@ agent/
 And your ``__init__.py`` will have to at least contain function ``create_agent(test_case_id)`` which will return the agent with the specified ``test_case_id``.
 
 It might be useful for you to read our FAQ before proceeding with your submission:
-[Frequently Asked Questions](https://github.com/cs4246/meta/wiki/04-FAQ). You might also benefit from reading our system's 
-[known issues](https://github.com/cs4246/meta/wiki/04-FAQ#known-issues).
+[Frequently Asked Questions](https://github.com/cs4246/meta/wiki/04-FAQ).
 
 # Interpreting Result
 Note the following points regarding interpreting the evaluation in aiVLE.
@@ -44,4 +39,3 @@ Note the following points regarding interpreting the evaluation in aiVLE.
 
 1. There will be some delay before your submission will get processed depending on the number of queues. Hence, make sure that your submission runs locally before submitting.
 2. There will be a limit of some submissions a day (depending on the task), use it wisely.
--->
