@@ -11,7 +11,7 @@ You can check whether your agent is installable by running:
 pip install /path/to/your/agent.zip
 ```
 
-**IMPORTANT:** Make sure that you uploaded the correct zipped agent file with the [appropriate formatting](https://github.com/cs4246/meta/wiki/Web-Submission#submission) (appropriate modification of template). Most of the time the error arises because of the introduction of additional folder. For example:
+**IMPORTANT:** Make sure that you uploaded the correct zipped agent file with the [appropriate formatting](https://github.com/cs4246/meta/wiki/04-Assignment-Submission-Guide#submission) (appropriate modification of template). Most of the time the error arises because of the introduction of additional folder. For example:
 ```
 // Incorrect folder structure
 
