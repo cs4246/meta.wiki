@@ -4,7 +4,7 @@
 
 * *Error: No such file or directory: 'sas_plan':*
     * make sure to call the `gen.generateDomainPDDL()` function at the end of `generateDomainPDDLFile()` function.
-    * otherwise, this means the pddl solver cannot find a solution for the problem description you generated, please check it.
+    * otherwise, this means the pddl solver cannot find a solution for the problem description you generated, please check your codes and logic.
 * *In task 2, will the agent loop like the cars?*
     * No, only the cars loop.
 * *How to set the agent speed to (-3, -1) in task 2?*
