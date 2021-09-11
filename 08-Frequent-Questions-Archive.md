@@ -7,7 +7,7 @@
 * How to set the agent speed to (-3, -1) in task 2?
     * You need to manually change the `agent_speed_range` when making the evnrionment (in test function):
     ```
-    env = gym.make('GridDriving-v0', lanes=LANES, width=WIDTH, random_seed=RANDOM_SEED, agent_speed_range=**(-3, -1)**)
+    env = gym.make('GridDriving-v0', lanes=LANES, width=WIDTH, random_seed=RANDOM_SEED, agent_speed_range=(-3, -1))
     ```
 * Why doesn't my newly added actions work in task 2?
     * You need to add your action names in both simulateSolution and generatePlan functions as the original actions did. **Note: the two functions are different! Don't use env.step in generatePlan.**
