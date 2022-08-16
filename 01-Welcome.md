@@ -8,7 +8,7 @@ Some useful links for your quick reference.
   * How to pull and use the Docker image: <https://github.com/cs4246/docker-base>
   * How to use the Grid Driving environment: <https://github.com/cs4246/gym-grid-driving>
   * A walk-through of the Grid Driving environment on Google Colab: <https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd>
-  * How to register and submit programming homeworks on aiVLE: <https://github.com/cs4246/meta/wiki/03-Assignment-Submission-Guide>
+  * How to register and submit programming homeworks on aiVLE: <https://github.com/cs4246/meta/wiki/04-Assignment-Submission-Guide>
 
 - For SoC accounts and clusters:
   * How to register for SoC account: <https://mysoc.nus.edu.sg/~newacct>
