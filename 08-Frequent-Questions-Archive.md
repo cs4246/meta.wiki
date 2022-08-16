@@ -1,3 +1,4 @@
+<!--
 # Assignment 1
 
 ## Programming Tasks
@@ -27,3 +28,4 @@
 * The last local test (index 5) seems not passable in the mcst task, you can focus on the first 5 (index 0-4) tests.
 * *What is the base of log in UCT equation in MCST task?*
     * It's `e` by default, you can refer to the lecture slides.
+-->
