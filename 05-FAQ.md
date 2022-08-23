@@ -1,8 +1,6 @@
-# Assignment Submission Guide
+# Assignment Submission Errors
 
-## How do I fix certain error on submission?
-
-### AgentInstallError
+## AgentInstallError
 
 Check the error that is given and fix accordingly. It is important to note that **internet connection is disabled** during agent installation. Any attempt to access the outer world (internet) will result in an error.
 
@@ -36,7 +34,7 @@ The above folder structure is **incorrect**. To make sure that you zip correctly
 ```
 
 
-### AgentNotFound
+## AgentNotFound
 
 Note: this guide also applies to other import related errors.
 
@@ -51,15 +49,15 @@ create_agent(test_case_id)
 
 If it didn't crash, it means that you are good to go.
 
-### TimeoutException
+## TimeoutException
 
 This means that your agent is not fast enough. You have to make your agent runs faster.
 
-### MalformedOutputError
+## MalformedOutputError
 
 This error usually indicates that there is some issue with the output of the program (agent), or somehow it fails to run. In most cases, this error is triggered by some print function somewhere in **your code** (not in our code).
 
-### RunnerError
+## RunnerError
 
 This usually caused by the agent exiting with a non-zero exit code. Please read the error message to figure out what's wrong. If the returned error message is empty, it's most likely being caused by a bad system call (see known issues).
 
