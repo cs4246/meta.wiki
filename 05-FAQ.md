@@ -33,6 +33,7 @@ The above folder structure is **incorrect**. To make sure that you zip correctly
     ...
 ```
 
+**This is very important for MAC users, as zipping the folder on MAC usually generates other folder/files (e.g., _MACOSX, ._.DS_Store). So please make sure that the `setup.py` is in the root folder after unzipping.**
 
 ## AgentNotFound
 
