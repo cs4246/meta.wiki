@@ -8,7 +8,7 @@
 * On Reinforcement Learning:
 	1. A list of key papers in reinforcement learning: https://spinningup.openai.com/en/latest/spinningup/keypapers.html
 	1. pysc2: a interface of StarCraft II mini-games environment: https://github.com/deepmind/pysc2
-	1. MineRL: a interface and replay database of MineCraft game environment: https://minerl.io/
+	1. MineRL: a interface and replay database of MineCraft game environment: https://minerl.io/basalt/
 
 ### For project type 4 (competition), some relevant competitions include:
 
