@@ -4,7 +4,7 @@ To be updated!
 
 ## Programming Tasks
 
-* *Test cases*:
+* *Coding fields*:
     * For task 1 (parking task), please only code in the three parts with "FILL ME".
     * For task 2 (crossing task), you can add codes outside the "FILL ME" field or even modify some codes in the template if necessary.
 * *Error: No such file or directory: 'sas_plan':*
