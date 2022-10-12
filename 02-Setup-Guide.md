@@ -36,9 +36,11 @@ Now you should have set up your docker and could run your codes in it. The envir
 
 
 
-However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
+
 
 # Manual Setup (Not Recommended)
+
+However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
 
 ## Virtual Environment
 
