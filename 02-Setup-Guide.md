@@ -2,8 +2,9 @@
 
 - Use a Docker image that we have set up for you, which is **highly recommended**.
 - Manually set it up by your self.
+-->
 
-# Docker (Highly Recommended)-->
+# Docker (Recommended)
 
 ## Installation
 
@@ -36,7 +37,7 @@ Now you should have set up your docker and could run your codes in it. The envir
 
 
 
-
+<!-- 
 
 # Manual Setup (Not Recommended)
 
@@ -44,7 +45,7 @@ However, if you like to live on the edge, you may not use this approach and foll
 
 ## Virtual Environment
 
-We recommend that using a python virtual environment to manage the packages, you can choose to use [Anaconda](https://www.anaconda.com/), [venv](https://docs.python.org/3/tutorial/venv.html) and anyone else. Here we show you one of the methods using `pyenv` to manage the virtual environments.
+We recommend using a python virtual environment to manage the packages, you can choose to use [Anaconda](https://www.anaconda.com/), [venv](https://docs.python.org/3/tutorial/venv.html), or any other package manager. Here we show you one of the methods using `pyenv` to manage the virtual environments.
 
 Install the ``pyenv``, Python version management tools by executing
 
@@ -102,3 +103,4 @@ pip install -e .
 
 For detail on how you can use the simulator, please visit a [walk-through](https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd) we prepared on Google Colab.
 
+-->
