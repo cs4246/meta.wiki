@@ -28,9 +28,9 @@ Since we will use Docker for our setup, you will need to install it first. Pleas
 
 Please follow the Docker usage guide: <https://github.com/cs4246/docker-base>. This is the preferred way to do things as to minimize the issues regarding compatibilities and complexities that might arise due to different hardware and operating system. 
 
-## Get Familer with Grid Driving Environment
+## Get familiar with Grid Driving Environment
 
-Now you should have set up your docker and could run your codes in it. The environment we are going to work on is *Gym Grid Driving*, an OpenAI gym environment. Note that you **don't** have to install the Grid Driving environment anymore, as it has been included in the docker, but you may want to get familer with it, because we will carry out all the programming homeworks on it. For more details about how to use the simulator, please refer to:
+Now you should have set up your docker and could run your codes in it. The environment we are going to work on is *Gym Grid Driving*, an OpenAI gym environment. Note that you **don't** have to install the Grid Driving environment anymore, as it has been included in the docker, but you may want to get familiar with it, because we will carry out all the programming homework on it. For more details about how to use the simulator, please refer to:
 
 1. The GitHub repo: <https://github.com/cs4246/gym-grid-driving>
 2. A walk-through we prepared on Google Colab: <https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd>
@@ -41,7 +41,7 @@ Now you should have set up your docker and could run your codes in it. The envir
 
 # Manual Setup (Not Recommended)
 
-However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
+However, if you like to live on the edge, you may use this approach and follow the alternatives given below.
 
 ## Virtual Environment
 
