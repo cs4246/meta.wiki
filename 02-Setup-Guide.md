@@ -35,7 +35,6 @@ Now you should have set up your docker and could run your codes in it. The envir
 2. A walk-through we prepared on Google Colab: <https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd>
 
 
-<!--
 
 However, if you like to live on the edge, you may not use this approach and follow the alternatives given below.
 
@@ -101,4 +100,3 @@ pip install -e .
 
 For detail on how you can use the simulator, please visit a [walk-through](https://colab.research.google.com/drive/1nfE3Gdj6qkog43mihNkC-YFqT4jCgKRd) we prepared on Google Colab.
 
--->
