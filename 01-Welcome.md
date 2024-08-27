@@ -2,6 +2,7 @@
 
 Some useful links for your quick reference.
 
+<!--
 - For the programming homeworks in the module:
 
   * How to setup the programming environment on your own desktop: <https://github.com/cs4246/meta/wiki/02-Setup-Guide>
@@ -15,4 +16,4 @@ Some useful links for your quick reference.
   * How to apply/activate SoC computing clusters: <https://mysoc.nus.edu.sg/~myacct/services.cgi>
   * SoC computing clusters using guide: <https://dochub.comp.nus.edu.sg/cf/guides/compute-cluster/start>
   * How to setup SoC VPN: <https://dochub.comp.nus.edu.sg/cf/guides/network/vpn>
- 
+--> 
